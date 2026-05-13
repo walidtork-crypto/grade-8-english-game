@@ -1,0 +1,623 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Grade 8 ATS English Revision | How Things Change + Natural Resources&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Poppins', 'Segoe UI', system-ui, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #0b2b3b 0%, #1a4a5f 50%, #0d3b48 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Dark mode */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body.dark {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #0a0f1c 0%, #0f172a 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body.dark .glass-card, body.dark .question-container, body.dark .home-screen, body.dark .results-panel {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(15, 25, 35, 0.9);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(16px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(255, 215, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Main container */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.game-wrapper {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1400px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Glassmorphism */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.glass-card, .home-screen, .question-container, .results-panel {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 32px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(255, 255, 255, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.4s ease;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Header */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.game-header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(0, 0, 0, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.scoreboard {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #ffd966, #ffb347);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 8px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e3c3f;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.timer-box {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #0a2f44;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 8px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #ffd966;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 12px rgba(255, 220, 100, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>button {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(95deg, #ffd966, #ffb347);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.2s, box-shadow 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: scale(1.02);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-buttons {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 20px 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(0, 0, 0, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #ffd966;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-btn.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #ffb347;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e2a2e;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.question-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 20px 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.question-text {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.options-grid {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 25px 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.option {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(0, 0, 0, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 14px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(255, 255, 255, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.option:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #ffd966;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e3c3f;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateX(5px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.correct-pulse {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: pulseGreen 0.6s ease;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #2ecc71 !important;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #2ecc71;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.wrong-shake {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: shake 0.4s ease-in-out;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #e74c3c !important;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes pulseGreen {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { transform: scale(1); background: #2ecc71; box-shadow: 0 0 0 0 #2ecc71; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>50% { transform: scale(1.02); box-shadow: 0 0 0 12px rgba(46, 204, 113, 0.4); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes shake {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0%,100%{ transform: translateX(0);}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>25%{ transform: translateX(-6px);}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>75%{ transform: translateX(6px);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.progress-bar-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #2c3e50;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 20px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.progress-fill {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(90deg, #ffd966, #ffb347);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 0%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: width 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge-area {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 15px 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 215, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 6px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 3px solid gold;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.results-panel {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.question-text { font-size: 1.2rem; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.options-grid { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.game-header { flex-direction: column; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.confetti-canvas {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 1000;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;div class="game-wrapper" id="app"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- dynamic rendering --&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// --------------------------------------------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// 100 QUESTIONS generated from Units 8 &amp; 9 (How Things Change + Natural Resources)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// --------------------------------------------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const QUESTIONS = [];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// helper to add questions</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function add(id, section, text, options, correct, explanation, type = "mcq") {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>QUESTIONS.push({ id, section, text, options, correct, explanation, type });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// UNIT 9: Natural Resources + Pearl diving + Oil + Water + Farming + Hydroponics</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(1, "Reading", "What did Emirati pearl divers use in the past to collect pearls?", ["Oxygen tanks", "Goggles and air tanks", "They would dive without air tanks or goggles", "Machines"], "They would dive without air tanks or goggles", "Pearl divers in the past dived manually without modern gear.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(2, "Vocabulary", "A 'resource' means:", ["A problem", "Something useful from nature", "A type of fish", "A building"], "Something useful from nature", "Oil, water, pearls are natural resources.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(3, "Grammar", "Oil ________ in Abu Dhabi in 1958.", "was discovered", "discovered", "is discovered", "has discovered", "was discovered", "Past simple passive: was discovered");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(4, "Reading", "How do pearl farms collect pearls today?", ["By diving", "By growing pearls inside clams in nets", "By machines only", "By importing"], "By growing pearls inside clams in nets", "Pearl farming uses clams hanging in nets.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(5, "Vocabulary", "Hydroponics means:", ["Farming with soil", "Farming without soil using water and nutrients", "Fishing", "Desalination"], "Farming without soil using water and nutrients", "Hydroponics saves water.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(6, "Grammar", "Farmers in the past ________ a lot of water. (used to)", "use", "used to use", "would using", "using", "used to use", "Used to + base verb");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(7, "UAE", "Which Emirate has the largest oil reserves?", ["Dubai", "Sharjah", "Abu Dhabi", "Ajman"], "Abu Dhabi", "Abu Dhabi holds most of UAE's oil.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(8, "Vocabulary", "Desalination is:", ["Removing salt from seawater", "Planting trees", "Cloud seeding", "Drilling oil"], "Removing salt from seawater", "UAE uses desalination for fresh water.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(9, "Grammar", "If we don't reduce water usage, groundwater ________ gone by 2066.", "will be", "is", "was", "has", "will be", "First conditional: will + be");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(10, "Reading", "Why is hydroponic farming better for the environment?", ["Uses more soil", "Reuses 80% of water and less land", "Uses chemicals", "Needs no sun"], "Reuses 80% of water and less land", "Hydroponics reduces water waste.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(11, "Vocabulary", "A 'well' is:", ["A type of boat", "A hole to get water or oil", "A farm", "A pearl"], "A hole to get water or oil", "Water wells provide groundwater.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(12, "Grammar", "The UAE ________ on December 2nd, 1971. (Form)", "was formed", "is formed", "forms", "formed", "was formed", "Passive voice: was formed.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(13, "Reading", "What helps clams stay clean on a pearl farm?", ["Chemicals", "Fish eat dead skin off clams", "Farmers clean them", "Sunlight"], "Fish eat dead skin off clams", "Fish keep clams healthy.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(14, "Vocabulary", "Consumption means:", ["Production", "Using something", "Saving", "Discovering"], "Using something", "Energy consumption is using energy.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(15, "Grammar", "He is the boy ________ father is an engineer.", "who", "which", "whose", "whom", "whose", "Whose shows possession.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(16, "UAE", "Which energy is part of UAE 2050 goals?", ["Only oil", "Clean energy, gas, nuclear, clean coal", "Only solar", "Only wind"], "Clean energy, gas, nuclear, clean coal", "Diversified energy mix.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(17, "Grammar", "They ________ dive for pearls in the old days. (would)", "would", "used", "were", "are", "would", "Would for repeated past actions.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(18, "Reading", "Traditional date palm farming used a:", ["Drip system", "Falaj water system", "Hydroponics", "Desalination"], "Falaj water system", "Falaj divided water to palms.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(19, "Vocabulary", "Organic food means:", ["Grown with chemicals", "Grown without chemicals", "Imported", "Processed food"], "Grown without chemicals", "Organic farming is natural.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(20, "Grammar", "Oil ________ from Dubai for the first time in 1969.", "was exported", "exported", "is exported", "exports", "was exported", "Past passive.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(21, "Reading", "How much water is needed for 1kg of lettuce with hydroponics?", ["300 liters", "20 liters", "100 liters", "50 liters"], "20 liters", "Hydroponics saves ~93% water.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(22, "Vocabulary", "A 'crop' is:", ["A type of animal", "A plant grown for food", "A machine", "A resource"], "A plant grown for food", "Tomatoes and dates are crops.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(23, "Grammar", "Malala has been writing her blog ________ she was ten.", "for", "since", "during", "from", "since", "Since + point in time.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(24, "UAE", "Cloud seeding is used to:", ["Stop rain", "Increase rainfall", "Desalinate", "Drill oil"], "Increase rainfall", "UAE uses cloud seeding for more rain.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(25, "Grammar", "The reason ________ I was late is the traffic.", "why", "where", "when", "what", "why", "Reason + why.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(26, "Reading", "According to the forum, if groundwater is overused it might be gone by:", ["2050", "2066", "2100", "2030"], "2066", "Water depletion threat.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(27, "Vocabulary", "'To produce' means:", ["To destroy", "To make or create", "To find", "To use"], "To make or create", "Produce food/goods.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(28, "Grammar", "I ________ eat fast food, but now I prefer healthy meals.", "used to", "would to", "use to", "getting used to", "used to", "Used to for past habits.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(29, "Reading", "Which farming technique uses no soil?", ["Traditional", "Hydroponic", "Organic", "Date farming"], "Hydroponic", "Hydroponic = water + nutrients.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(30, "Vocabulary", "A 'consumer' is:", ["A farmer", "A person who buys goods", "A diver", "A teacher"], "A person who buys goods", "Consumers purchase products.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Unit 8: How things change (present perfect, used to, population, eating habits, World Cup)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(31, "Grammar", "Ryan ________ millions of dirhams for his charity so far.", "collect", "has collected", "collected", "collects", "has collected", "Present perfect with so far.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(32, "Vocabulary", "An 'elderly' person is:", ["Young", "Old", "Middle-aged", "Child"], "Old", "Elderly means senior.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(33, "Grammar", "When I was young, I ________ have long hair.", "used to", "would", "was", "did", "used to", "Used to for state (have).");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(34, "Reading", "Between 2015-2020 which Emirate has predicted largest % growth?", ["Dubai", "Umm Al Quwain", "Abu Dhabi", "Sharjah"], "Umm Al Quwain", "17% growth predicted for UAQ.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(35, "Vocabulary", "A 'trend' is:", ["A fixed rule", "A general direction of change", "A problem", "A solution"], "A general direction of change", "Population trends go up/down.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(36, "Grammar", "The number of people ________ since 2010.", "has increased", "have increased", "is increasing", "increase", "has increased", "Singular: number has.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(37, "Reading", "In 1994, how many spectators watched the FIFA World Cup in USA?", ["2.5 million", "3,568,567", "4 million", "1.3 million"], "3,568,567", "USA 1994 had record.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(38, "Grammar", "She has been studying ________ four hours.", "for", "since", "in", "at", "for", "For + duration.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(39, "Vocabulary", "Education means:", ["Teaching and learning", "Travel", "Money", "Farming"], "Teaching and learning", "Education is key to change.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(40, "Grammar", "Look! The number of people ________ (grow) rapidly.", "is growing", "grows", "grew", "has grown", "is growing", "Present continuous for now.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(41, "Reading", "In Spain, lunch breaks used to be ________ hours.", "1", "2", "3", "4", "3", "Workers had 3 hours for lunch.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(42, "Grammar", "I ________ chocolate every day when I was a kid.", "would eat", "used to eat", "both A and B", "eat", "both A and B", "Would / used to both correct.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(43, "Vocabulary", "Public transportation means:", ["Private car", "Buses/trains for everyone", "Walking", "Bicycle"], "Buses/trains for everyone", "Public is for all.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(44, "UAE", "Which Emirate has the largest population in 2017?", ["Sharjah", "Dubai", "Abu Dhabi", "Ajman"], "Dubai", "Dubai ~2.58 million.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(45, "Grammar", "The new museum ________ more tourists next year.", "will attract", "attracts", "attracted", "is attracting", "will attract", "Future simple prediction.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(46, "Reading", "What happened to the price of olive oil according to the eating habits article?", ["Increased", "Decreased", "Stayed same", "Not mentioned"], "Decreased", "Use of olive oil decreased.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(47, "Grammar", "My grandma ________ me stories every night. (past habit)", "would tell", "used to tell", "tells", "both would/used to", "both would/used to", "Both express past habit.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(48, "Vocabulary", "Funding means:", ["Money for a project", "A building", "A law", "A resource"], "Money for a project", "Government funding for schools.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(49, "Grammar", "If it rains tomorrow, the match ________ cancelled.", "will be", "is", "was", "has been", "will be", "First conditional: will be.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(50, "Reading", "Between 2010-2015 which Emirate had a 6% population decrease?", ["Abu Dhabi", "Ajman", "Ras al Khaimah", "Dubai"], "Ras al Khaimah", "6% decrease in RAK.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(51, "Grammar", "The room ________ by the cleaner yesterday.", "was cleaned", "cleaned", "is cleaned", "has cleaned", "was cleaned", "Past passive.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(52, "Vocabulary", "A 'blog' is:", ["A newspaper", "An online journal", "A textbook", "A letter"], "An online journal", "Malala wrote a blog.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(53, "Grammar", "Nasser has lived in Abu Dhabi ________ 2015.", "since", "for", "from", "during", "since", "Since specific year.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(54, "UAE", "What percentage of clean energy is targeted for UAE 2050?", ["25%", "44%", "50%", "30%"], "44%", "UAE Energy Strategy 2050: 44% clean energy.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(55, "Grammar", "This is the city ________ I was born.", "where", "which", "who", "whose", "where", "Where for places.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(56, "Reading", "Why do consumers in UAE buy local organic food?", ["Cheaper", "No chemicals and fresh", "Imported better", "More variety"], "No chemicals and fresh", "Local organic = fresh, no chemicals.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(57, "Grammar", "Dubai has around 4 billion barrels of oil in ________.", "reserve", "reserves", "reserving", "reserved", "reserves", "Oil reserves.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(58, "Vocabulary", "Spectators means:", ["Players", "Viewers", "Coaches", "Referees"], "Viewers", "World Cup spectators.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(59, "Grammar", "The population of Ajman ________ from 460,000 to 441,000.", "decreased", "increased", "rose", "grew", "decreased", "Decrease = reduction.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(60, "Reading", "Which country hosted the first men's World Cup?", ["Brazil", "Uruguay", "Italy", "Germany"], "Uruguay", "1930 Uruguay.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(61, "Grammar", "While I was studying, my brother ________ (play) video games.", "was playing", "played", "plays", "has played", "was playing", "Past continuous.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(62, "Vocabulary", "To 'attend' school means:", ["To skip", "To go to", "To finish", "To start"], "To go to", "Attend = be present.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(63, "Grammar", "The tickets ________ (sell) before the concert started.", "had been sold", "were sold", "sold", "have sold", "were sold", "Passive past simple.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(64, "Reading", "What is the main advantage of hydroponics for UAE?", ["Saves water", "Cheap labor", "More taste", "Uses soil"], "Saves water", "Water scarcity solved by hydroponics.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(65, "Grammar", "My brother is the one ________ won the competition.", "which", "who", "where", "whose", "who", "Who for people subject.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(66, "Vocabulary", "A 'solution' is:", ["A problem", "A way to fix a problem", "A type of water", "A resource"], "A way to fix a problem", "Solution to challenges.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(67, "Grammar", "By 1991, oil production in Dubai ________ 410,000 barrels per day.", "reached", "has reached", "was reaching", "had reached", "reached", "Past simple fact.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(68, "Reading", "Pearl farming is safer than traditional diving because:", ["No fish", "No need to hold breath down deep", "Machines", "Shallow water"], "No need to hold breath down deep", "Less risk of drowning.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(69, "Grammar", "I ________ (finish) my homework already.", "have finished", "finished", "finish", "was finishing", "have finished", "Present perfect already.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(70, "UAE", "Which Sheikh named the Fateh oil field?", ["Sheikh Zayed", "Sheikh Rashid bin Saeed", "Sheikh Mohammed", "Sheikh Khalifa"], "Sheikh Rashid bin Saeed", "He personally named Fateh.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(71, "Grammar", "The number of females in Dubai ________ (increase) steadily over the past decade.", "has increased", "is increasing", "increased", "increase", "has increased", "Present perfect for trend.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(72, "Vocabulary", "'To reduce' means:", ["To increase", "To make smaller", "To find", "To waste"], "To make smaller", "Reduce water usage.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(73, "Grammar", "If people raise awareness, they ________ (save) water.", "will save", "save", "saved", "would save", "will save", "First conditional result.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(74, "Reading", "According to the article 'Homegrown Pearls', where is the pearl farm?", ["Dubai", "Abu Dhabi", "Ras Al Khaimah", "Fujairah"], "Ras Al Khaimah", "Fatima's farm in RAK.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(75, "Grammar", "Falaj system ________ (use) to send water to villages.", "was used", "used", "is used", "has used", "was used", "Past passive.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(76, "Vocabulary", "'Coast' means:", ["Mountain", "Land near the sea", "Desert", "River"], "Land near the sea", "UAE has Arabian Gulf coast.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(77, "Grammar", "She ________ (live) in Sharjah since 2010.", "has lived", "lived", "was living", "lives", "has lived", "Since + present perfect.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(78, "UAE", "What is the smallest Emirate by population in 2017?", ["Fujairah", "Ajman", "Umm Al Quwain", "Ras Al Khaimah"], "Umm Al Quwain", "72,096 people.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(79, "Grammar", "These are the pearls ________ we collected.", "which", "who", "whose", "where", "which", "Which for things.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(80, "Reading", "The writer says that imported produce is usually:", "organic", "sprayed with chemicals", "fresh", "hydroponic", "sprayed with chemicals", "Chemicals to preserve.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(81, "Grammar", "I ________ to the cinema last night.", "went", "go", "have gone", "was going", "went", "Past simple.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(82, "Vocabulary", "A 'challenge' is:", "a prize", "a difficult task", "an easy thing", "a game", "a difficult task", "Ryan's challenges.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(83, "Grammar", "The shop ________ (close) by the time we arrived.", "had closed", "closed", "has closed", "was closed", "had closed", "Past perfect.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(84, "Reading", "What happened between 2005 and 2010 in all Emirates?", "Population decreased", "Population increased", "Stayed same", "No data", "Population increased", "All experienced growth.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(85, "Grammar", "We ________ (use) to go fishing every Friday.", "used", "would", "were", "use", "used", "Used to + infinitive.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(86, "UAE", "Which energy source is NOT part of 2050 UAE goals?", "Solar", "Wind", "Coal only", "Nuclear", "Coal only", "Clean coal included, not only coal.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(87, "Grammar", "Right now, the students ________ (take) a test.", "are taking", "take", "took", "have taken", "are taking", "Present continuous.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(88, "Reading", "In the past what did Emiratis use dates for?", "Only sweets", "Main part of diet + shelter", "Export", "Medicine", "Main part of diet + shelter", "Dates provided food and shelter.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(89, "Grammar", "The bridge ________ (build) in 1980.", "was built", "built", "is built", "has built", "was built", "Passive simple past.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(90, "Vocabulary", "Sustainable means:", "able to continue without harming", "wasteful", "fast", "non-renewable", "able to continue without harming", "Sustainability = long-term.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(91, "Grammar", "I ________ (never/see) such a beautiful farm.", "have never seen", "never saw", "never see", "never seen", "have never seen", "Present perfect experience.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(92, "Reading", "Who wrote a blog about education?", "Ryan", "Malala", "Fatima", "Sheikh Zayed", "Malala", "Malala Yousafzai's blog.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(93, "Grammar", "If you heat water to 100°C, it ________ (boil).", "boils", "will boil", "boiled", "would boil", "boils", "Zero conditional fact.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(94, "Vocabulary", "An 'increase' is:", "a rise", "a fall", "the same", "nothing", "a rise", "Population increase.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(95, "Grammar", "She is the scientist ________ discovered a new resource.", "which", "who", "whom", "whose", "who", "Who for person subject.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(96, "UAE", "What traditional water system helped date farming?", "Hydroponics", "Falaj", "Drip irrigation", "Desalination", "Falaj", "Ancient water division.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(97, "Grammar", "The government ________ (announce) a new sustainability plan last week.", "announced", "has announced", "was announcing", "announces", "announced", "Past simple.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(98, "Reading", "Which World Cup had a slight decline in spectators (2006)?", "Germany", "USA", "Brazil", "Italy", "Germany", "3,367,000 spectators.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(99, "Grammar", "He ________ (not/used to) like vegetables, but now he loves them.", "didn't use to", "used not to", "didn't used", "not used", "didn't use to", "Negative used to.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>add(100, "Vocabulary", "The word 'economy' refers to:", "weather", "wealth and resources of a country", "sports", "education", "wealth and resources of a country", "UAE's growing economy.");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Game state</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentQuestions = [...QUESTIONS];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentIndex = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let score = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let streak = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let xp = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let level = 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let timerInterval = null;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let timeLeft = 20;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let sectionFilter = "All";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let answered = false;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let totalAnswered = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let sectionStats = { Reading: { correct: 0, total: 0 }, Vocabulary: { correct: 0, total: 0 }, Grammar: { correct: 0, total: 0 }, UAE: { correct: 0, total: 0 } };</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let unlockedBadges = [];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let nickname = "Champion";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let darkMode = false;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let soundEnabled = true;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Helper: play beep/click</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function playSound(type) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!soundEnabled) return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let audio = new Audio();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (type === 'correct') audio.src = "data:audio/wav;base64,U3RlYWx0aCBzb3VuZA==";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>else if (type === 'wrong') audio.src = "data:audio/wav;base64,V3Jvbmcgc291bmQ=";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>else audio = new Audio();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// dummy because base64 short beep not critical, we just simulate</p>
+<p class="p1"><span class="Apple-converted-space">        </span>audio.play().catch(e=&gt;console.log);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateBadges() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (score &gt;= 200 &amp;&amp; !unlockedBadges.includes("Grammar Master")) unlockedBadges.push("Grammar Master");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (sectionStats.Vocabulary.correct &gt;= 10 &amp;&amp; !unlockedBadges.includes("Vocabulary Hero")) unlockedBadges.push("Vocabulary Hero");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (sectionStats.Reading.correct &gt;= 8 &amp;&amp; !unlockedBadges.includes("Reading Champion")) unlockedBadges.push("Reading Champion");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (sectionStats.UAE.correct &gt;= 6 &amp;&amp; !unlockedBadges.includes("UAE Genius")) unlockedBadges.push("UAE Genius");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (currentQuestions.length - currentIndex &lt;= 0 &amp;&amp; score &gt; 500) unlockedBadges.push("Sustainability Expert");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function addXP(amount) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>xp += amount;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (xp &gt;= level * 100) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>level++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>xp = 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>unlockedBadges.push("Level Up!");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function nextQuestion() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (timerInterval) clearInterval(timerInterval);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (currentIndex &gt;= currentQuestions.length) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showResults();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>answered = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>timeLeft = 18;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>startTimer();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function startTimer() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (timerInterval) clearInterval(timerInterval);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>timerInterval = setInterval(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!answered &amp;&amp; timeLeft &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>timeLeft--;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderTimer();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (timeLeft === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>clearInterval(timerInterval);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>handleTimeout();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else if (answered) clearInterval(timerInterval);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, 1000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function handleTimeout() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (answered) return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>answered = true;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// wrong automatically</p>
+<p class="p1"><span class="Apple-converted-space">        </span>playSound('wrong');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>streak = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>totalAnswered++;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const q = currentQuestions[currentIndex];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (sectionStats[q.section]) sectionStats[q.section].total++;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>showFeedback(false, q.explanation);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentIndex++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>nextQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, 1500);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function handleAnswer(selected) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (answered) return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>answered = true;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clearInterval(timerInterval);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const q = currentQuestions[currentIndex];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const isCorrect = (selected === q.correct);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (isCorrect) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let points = 10 + (streak &gt;= 3 ? 5 : 0) + (timeLeft &gt; 10 ? 3 : 0);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>score += points;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>streak++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>addXP(points);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>playSound('correct');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (sectionStats[q.section]) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>sectionStats[q.section].correct++;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>sectionStats[q.section].total++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>totalAnswered++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showFeedback(true, q.explanation);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.option').forEach(opt =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (opt.innerText === q.correct) opt.classList.add('correct-pulse');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>updateBadges();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>score = Math.max(0, score - 5);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>streak = 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>playSound('wrong');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (sectionStats[q.section]) sectionStats[q.section].total++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>totalAnswered++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showFeedback(false, q.explanation);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.option').forEach(opt =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (opt.innerText === selected) opt.classList.add('wrong-shake');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (opt.innerText === q.correct) opt.classList.add('correct-pulse');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentIndex++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>nextQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, 1500);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showFeedback(isCorrect, explanation) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let fbDiv = document.getElementById('feedbackMsg');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (fbDiv) fbDiv.innerHTML = `&lt;div style="background:${isCorrect ? '#2ecc71' : '#e74c3c'}; padding:12px; border-radius:20px; margin-top:15px;"&gt;${isCorrect ? '✅ Correct! ' : '❌ Wrong! '} ${explanation}&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; { if (fbDiv) fbDiv.innerHTML = ''; }, 1300);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderTimer() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const timerSpan = document.getElementById('timerDisplay');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (timerSpan) timerSpan.innerText = `⏱️ ${timeLeft}s`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showResults() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const accuracy = totalAnswered ? ((sectionStats.Grammar.correct + sectionStats.Reading.correct + sectionStats.Vocabulary.correct + sectionStats.UAE.correct) / totalAnswered * 100).toFixed(1) : 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let weakest = "Grammar", strongest = "Reading";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let weakScore = 100, strongScore = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>for (let [sec, stat] of Object.entries(sectionStats)) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let perc = stat.total ? (stat.correct / stat.total * 100) : 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (perc &lt; weakScore) { weakScore = perc; weakest = sec; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (perc &gt; strongScore) { strongScore = perc; strongest = sec; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('app').innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="results-panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1&gt;🏆 GAME COMPLETE Mr. Walid's Champions 🏆&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;Nickname: ${nickname}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;Total Score: ${score} | XP: ${xp} | Level: ${level}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;Accuracy: ${accuracy}%&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;💪 Strongest: ${strongest} | ⚠️ Weakest: ${weakest}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="badge-area"&gt;${unlockedBadges.map(b =&gt; `&lt;span class="badge"&gt;🏅 ${b}&lt;/span&gt;`).join('')}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button id="playAgainBtn"&gt;🔁 PLAY AGAIN&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button id="homeBtn"&gt;🏠 HOME&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('playAgainBtn')?.addEventListener('click', () =&gt; resetGame());</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('homeBtn')?.addEventListener('click', () =&gt; location.reload());</p>
+<p class="p1"><span class="Apple-converted-space">        </span>triggerConfetti();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function triggerConfetti() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// simple confetti simulation</p>
+<p class="p1"><span class="Apple-converted-space">        </span>for (let i=0;i&lt;50;i++) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let conf = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>conf.style.position='fixed'; conf.style.width='8px'; conf.style.height='8px'; conf.style.background=`hsl(${Math.random()*360}, 80%, 60%)`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>conf.style.left=Math.random()*100+'%'; conf.style.top='-10px'; conf.style.borderRadius='50%'; conf.style.pointerEvents='none'; conf.style.zIndex=9999;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(conf);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let anim = conf.animate([{top:'-10px', opacity:1},{top:'100vh', opacity:0}], {duration:1500, easing:'ease-out'});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>anim.onfinish = () =&gt; conf.remove();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function resetGame() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>currentIndex = 0; score = 0; streak = 0; xp = 0; level = 1; totalAnswered = 0; answered = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sectionStats = { Reading: { correct: 0, total: 0 }, Vocabulary: { correct: 0, total: 0 }, Grammar: { correct: 0, total: 0 }, UAE: { correct: 0, total: 0 } };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>unlockedBadges = [];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>currentQuestions = sectionFilter === "All" ? [...QUESTIONS] : QUESTIONS.filter(q =&gt; q.section === sectionFilter);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>shuffleArray(currentQuestions);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>nextQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function shuffleArray(arr) { for (let i = arr.length - 1; i &gt; 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function setSection(section) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sectionFilter = section;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>resetGame();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderHome() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('app').innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="home-screen" style="padding:40px; text-align:center;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1 style="font-size:3rem;"&gt;📘 Grade 8 ATS English Revision Challenge&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p style="font-size:1.2rem;"&gt;Mr. Walid's Class - How Things Change &amp; Natural Resources&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div style="margin:30px 0;"&gt;&lt;input type="text" id="nickInput" placeholder="Your name" value="Student" style="padding:10px; border-radius:40px;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button id="startBtn"&gt;🚀 START GAME&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button id="sectionMenuBtn"&gt;📂 CHOOSE SECTION&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button id="darkToggleBtn"&gt;🌙 DARK MODE&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button id="soundToggleBtn"&gt;🔊 SOUND ${soundEnabled ? 'ON' : 'OFF'}&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('startBtn')?.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>nickname = document.getElementById('nickInput')?.value || "Champion";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>resetGame();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('sectionMenuBtn')?.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('app').innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="glass-card" style="padding:30px; text-align:center;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2&gt;Select Revision Section&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="section-buttons"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>${["All","Reading","Vocabulary","Grammar","UAE"].map(sec =&gt; `&lt;button class="section-btn" data-sec="${sec}"&gt;${sec}&lt;/button&gt;`).join('')}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.section-btn').forEach(btn =&gt; btn.addEventListener('click', (e) =&gt; { setSection(e.target.dataset.sec); }));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('darkToggleBtn')?.addEventListener('click', () =&gt; { document.body.classList.toggle('dark'); darkMode = !darkMode; });</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('soundToggleBtn')?.addEventListener('click', () =&gt; { soundEnabled = !soundEnabled; renderHome(); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderGame() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (currentQuestions.length === 0 || currentIndex &gt;= currentQuestions.length) { showResults(); return; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const q = currentQuestions[currentIndex];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const progress = ((currentIndex) / currentQuestions.length) * 100;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('app').innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="game-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="scoreboard"&gt;⭐ Score: ${score} | 🔥 Streak: ${streak} | 🧪 XP: ${xp} | 🎖️ Lv.${level}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="timer-box" id="timerDisplay"&gt;⏱️ ${timeLeft}s&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button id="quitBtn"&gt;🏠 Quit&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="progress-bar-container"&gt;&lt;div class="progress-fill" style="width:${progress}%;"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="question-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="question-text"&gt;${q.text}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="options-grid" id="optionsGrid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>${q.options.map(opt =&gt; `&lt;div class="option" data-opt="${opt}"&gt;${opt}&lt;/div&gt;`).join('')}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="feedbackMsg"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="badge-area"&gt;🏅 ${unlockedBadges.slice(0,4).join(' | ')}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelectorAll('.option').forEach(el =&gt; el.addEventListener('click', (e) =&gt; handleAnswer(e.currentTarget.dataset.opt)));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('quitBtn')?.addEventListener('click', () =&gt; location.reload());</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderTimer();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function render() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (currentQuestions.length === 0 || currentIndex &gt;= currentQuestions.length) {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if(currentQuestions.length) showResults(); else renderHome();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderGame();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>renderHome();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
